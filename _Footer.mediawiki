@@ -1,0 +1,60 @@
+{{redirect2|哈佛|一所位於中國黑龍江省哈爾濱市的佛學院|哈尔滨佛学院}}
+{{noteTA
+|G1 = 教育與研究
+|1 = zh-cn:继续教育学; zh-sg:继续教育学; zh-hk:持續進修學; zh-mo:持續進修學; zh-tw:進修學;
+|2 = zh-cn:口腔医学院; zh-sg:口腔医学院; zh-hk:牙醫學院; zh-mo:牙醫學院; zh-tw:牙醫學院;
+|3 = zh-cn:法学; zh-sg:法学; zh-hk:法律學; zh-mo:法律學; zh-tw:法學;
+|4=zh:佐治;zh-hans:乔治;zh-hk:佐治;zh-sg:乔治;zh-tw:喬治;zh-cn:乔治
+}}
+{{Infobox university
+|name = 哈佛大學
+|native_name = {{lang|en|Harvard University}}
+|image = [[File:Harvard Wreath.svg|200px]]
+|caption = {{small|哈佛大學校徽}}
+|latin_name =  {{lang|la|''Universitas Harvardiana''}}<small>{{lang|zh|（[[拉丁語|拉丁名稱]]）}}</small>
+|motto = {{lang|en|''Veritas''}} <small>{{lang|zh|（拉丁文）}}</small>
+| zhmotto    = 真理
+|established = 1636年
+|closed      =
+|re-established =
+|anniversary =
+|type        = [[私立]]、[[研究型大學|研究型]]
+|president   = [[劳伦斯·巴科]]
+|calendar = 學期制
+|secretary   =
+|endowment = 323億美元（2013年）<ref name="NACUBO">{{en}}{{cite web
+ |url = http://www.nacubo.org/Documents/Endowment%20Files/2013NCSEEndowmentMarketValuesRevisedJan232014.pdf 
+ |title=U.S. and Canadian Institutions Listed by Fiscal Year 2013 
+ |publisher=National Association of College and University Business Officers and Commonfund Institute 
+ |accessdate=2014-01-29 
+ |deadurl=yes 
+ |archiveurl = https://web.archive.org/web/20140201190959/http://www.nacubo.org/Documents/Endowment%20Files/2013NCSEEndowmentMarketValuesRevisedJan232014.pdf 
+ |archivedate=2014-02-01 
+}}</ref>
+|staff = 11,000（醫學）<br />2,500（其他）  
+|faculty   =  2,100<ref>{{en}}{{Cite book|publisher=Office of Institutional Research |title=Harvard University Fact Book |year=2009 |chapter=Faculty |url = http://www.provost.harvard.edu/institutional_research/Provost_-_09_18-19facuni.pdf |deadurl=yes |archiveurl = https://web.archive.org/web/20120425050912/http://www.provost.harvard.edu/institutional_research/Provost_-_09_18-19facuni.pdf |archivedate=2012-04-25 }} ("Unduplicated, Paid Instructional Faculty Count: 2,107. Unduplicated instructional faculty count is the most appropriate count for general reporting purposes.")</ref>
+|students      = 21,225
+|undergrad     = 7,181 
+|postgrad      = 14,044
+|location    = {{USA}}[[麻薩諸塞州|-{zh-tw:麻薩諸塞州; zh-cn:马萨诸塞州; zh-hk:麻省}-]][[剑桥 (马萨诸塞州)|劍橋市]]
+|campus      = 市區<br />本部{{Convert|210|acre|ha}}<br />醫學區{{Convert|22|acre|ha}}<br />奧爾斯頓{{Convert|359|acre|ha}}<ref name="Campus">{{en}}{{cite web |url = http://www.provost.harvard.edu/institutional_research/Provost_-_FB2009_10_Sec03_4_Plant.pdf |title=Faculties and Allied Institutions |year=2009 |publisher=Office of the Provost, Harvard University |accessdate=2010-08-27 |deadurl=yes |archiveurl = https://web.archive.org/web/20120905162014/http://www.provost.harvard.edu/institutional_research/Provost_-_FB2009_10_Sec03_4_Plant.pdf |archivedate=2012-09-05 }}</ref><br>其它資產{{Convert|4485|acre|ha}}<ref>{{en}}{{cite web |url = http://www.harvard.edu/harvard-glance |title = Harvard at a Glance |accessdate = 2013-06-15 |archive-url = https://web.archive.org/web/20130629093652/http://www.harvard.edu/harvard-glance |archive-date = 2013-06-29 |dead-url = no }}</ref>
+|colors      = <span style="background-color:#A41034;border:1px;color:#FFFFFF;padding:2px 7px">H</span> [[緋紅]]
+|nickname = 緋紅（校隊名稱）
+|affiliations = [[美國大學協會]]<br />[[新英格蘭學校聯會]]
+|athletics     = [[NCAA Division I]] – [[Ivy League]]（42支校隊）
+|free_label    = 校刊
+|free          = {{lang|en|''The Harvard Crimson''}}<br />（《哈佛大學校報》）
+|zip         =
+|telephone   =
+|website     = {{URL|http://www.harvard.edu/|Harvard.edu}}
+|logo        = [[File:Harvard University logo.PNG|哈佛大學標誌（包括其紋章樣式）]]
+|footnotes   =
+}}
+
+'''哈佛大學'''（{{lang-en|Harvard University}}）為一所本部坐落於[[麻省|-{zh-hans:麻省; zh-tw:麻薩諸塞州; zh-cn:马萨诸塞州; zh-hk:麻省}-]][[剑桥 (马萨诸塞州)|劍橋市]]的[[私立]][[研究型大學]]。其因歷史、學術影響力、[[財富]]等因素而獲評為世上最享負盛名的學府之一。<ref>{{en}}{{cite book|title=Making Harvard Modern: The Rise of America's University|last1=Keller|first1=Morton|last2=Keller|first2=Phyllis|publisher=Oxford University Press|isbn=0-19-514457-0|quote=Harvard's professional schools... won world prestige of a sort rarely seen among social institutions. (...) Harvard's age, wealth, quality, and prestige may well shield it from any conceivable vicissitudes.|year=2001|pages=463–481}}</ref><ref>{{en}}{{Cite book|title=How Harvard Rules: Reason in the Service of Empire|quote=... [Harvard's] tremendous institutional power and prestige (...) Within the nation's (arguably) most prestigious institution of higher learning ...|chapter=Sexual Shakedown|pages=326–336|year=1989|publisher=South End Press|isbn=0-89608-284-9|editor1-first=John|last=Spaulding|first=Christina|editor-last=Trumpbour}}</ref><ref>{{en}}{{cite web|url=http://www.bloomberg.com/news/2011-03-10/harvard-mit-ranked-most-prestigious-universities-study-reports.html|title=Harvard, MIT Ranked Most Prestigious Universities, Study Reports|author=David Altaner|publisher=Bloomberg|date=2011-03-09|accessdate=2012-03-01|archive-url=https://web.archive.org/web/20150115040232/http://www.bloomberg.com/news/2011-03-10/harvard-mit-ranked-most-prestigious-universities-study-reports.html|archive-date=2015-01-15|dead-url=no}}</ref><ref>{{en}}{{cite book|title=Collier's Encyclopedia|publisher=Macmillan Educational Co.|year=1986|quote=Harvard University, one of the world's most prestigious institutions of higher learning, was founded in Massachusetts in 1636.}}</ref><ref>{{en}}{{cite web|last=Newport|first=Frank|title=Harvard Number One University in Eyes of Public Stanford and Yale in second place|url=http://www.gallup.com/poll/9109/harvard-number-one-university-eyes-public.aspx|publisher=Gallup|access-date=2013-10-10|archive-url=https://web.archive.org/web/20130925172644/http://www.gallup.com/poll/9109/harvard-number-one-university-eyes-public.aspx|archive-date=2013-09-25|dead-url=no}}</ref>
+
+哈佛於1636年由當地的[[麻省議會|殖民地立法機關]]立案成立，迄今為[[殖民地學院列表|全美歷史最悠久的高等學府]]，並擁有[[北美]]最古老的[[哈佛大學校董委員會|校董委員會]]。<ref>{{en}}{{cite book|first1=Frederick |last1=Rudolph|title=The American College and University|year=1961|page=3|isbn=0-8203-1285-1|publisher=University of Georgia Press}}</ref> 其最初稱之為「新學院」，該機構為了感謝一名年輕的[[牧師]][[約翰·哈佛]]所作出的捐贈，而改名為「哈佛學院」。雖然從沒有與任何宗教派別有正式的聯繫，但早期的學院還是以培養[[公理會]]及[[一位論派|一位論派神職者]]為主要職責。可是自18世紀起，其課程與學生群體的宗教性質漸漸淡化，而19世紀的哈佛則進一步成為了{{link-en|波士頓婆羅門|Boston Brahmin|波士頓精英}}的文化起源地<ref>{{en}}{{cite journal|title=Harvard and the Boston Brahmins: A Study in Institutional and Class Development, 1800–1865|last=Story|first=Ronald|journal=Journal of Social History|volume=8|issue=3|year=1975|pages=94–121|doi=10.1353/jsh/8.3.94}}</ref><ref>{{en}}{{cite book|last=Farrell|first=Betty G.|title=Elite Families: Class and Power in Nineteenth-Century Boston|year=1993|isbn=0-7914-1593-7|publisher=State University of New York Press}}</ref>。美國[[南北戰爭]]後，當時的校長[[查爾斯·艾略特]]將哈佛各個學術機構綜合成了一所研究型大學，並增添了小班授課以及入學考試，而這些模式同時也影響了國家的中高等教育政策。此校亦為[[美洲大學協會]]14個原始成員之一<ref name="AAU">{{en}}{{cite web|url=http://www.aau.edu/about/article.aspx?id=5476|title=Member Institutions and years of Admission|publisher=Association of American Universities|accessdate=2010-08-28|archive-url=https://www.webcitation.org/69oUMM90E?url=http://www.aau.edu/about/article.aspx?id=5476|archive-date=2012-08-10|dead-url=no}}</ref>，並在[[經濟大蕭條]]及[[二次大戰]]後進一步修改了課程及收生政策。後與[[拉德克利夫學院]]合併成為了男女校。<ref name="AAU"/>
+
+校方目前共有十所學院及一所高等研究院。這些單位偏佈鄰近各區：其本部位於劍橋的{{link-en|哈佛庭院|Harvard Yard}}；[[哈佛醫學院|醫學]]、公共衛生及[[哈佛牙醫學院|牙醫學院]]位於[[波士頓]]的[[長木醫學區]]；而包括[[哈佛體育場]]在內的大學體育設施以及[[哈佛商學院|商學院]]則在{{link-en|奧爾斯頓|Allston}}。哈佛同時擁有龐大的[[資產]]，每年所收到的捐款回贈數目長期位列全球教育機構之首。<ref name="NACUBO1">{{en}}{{cite web|url=http://www.nacubo.org/Documents/research/2011NCSEPublicTablesEndowmentMarketValues319.pdf|title=U.S. and Canadian Institutions Listed by Fiscal Year 2011 Endowment Market Value|publisher=National Association of College and University Business Officers and Commonfund Institute|accessdate=2012-10-09}}{{dead link|date=2018年5月 |bot=InternetArchiveBot |fix-attempted=yes }}</ref><ref name="NACUBO2">{{en}}{{cite web|url=http://www.nacubo.org/Documents/research/2012NCSEPublicTablesEndowmentMarketValuesRevisedFebruary42013.pdf|title=U.S. and Canadian Institutions Listed by Fiscal Year 2012 Endowment Market Value|publisher=National Association of College and University Business Officers and Commonfund Institute|accessdate=2013-06-29}}{{dead link|date=2018年5月 |bot=InternetArchiveBot |fix-attempted=yes }}</ref><ref>{{en}}{{Cite web|title=NACUBO Endowment Study: Institutions Listed by Fiscal Year 2006 Market Value of Endowment Assets with Percent Change|url=http://www.nacubo.org/documents/research/2006NES_Listing.pdf|format=PDF|accessdate=2013-06-29|date=January 2007}}{{dead link|date=2018年5月 |bot=InternetArchiveBot |fix-attempted=yes }}</ref><ref name="NACUBO"/>
+
+哈佛大學為全美最難入讀的學府之一。<ref name=USBCN>{{en}}{{cite web|title=US News Best Colledge—Introduction of Harvard|url=http://colleges.usnews.rankingsandreviews.com/best-colleges/harvard-university-2155|access-date=2013-05-18|archive-url=https://web.archive.org/web/20130518140543/http://colleges.usnews.rankingsandreviews.com/best-colleges/harvard-university-2155|archive-date=2013-05-18|dead-url=no}}</ref> 學校的研究生課程較為多元化，而本科教育則主要集中在文理學範疇。校方在2007年起實行了財政援助政策，家庭年收入低於一定數目的學生獲得不同程度的學費豁免。<ref name=free/> 哈佛擁有全美最古老的圖書館系統，這同時也是全球最具規模的私立及[[大學圖書館]]系統，館藏量逾1600萬冊。<ref name=library>{{en}}{{cite web|url=http://www.ala.org/tools/libfactsheets/alalibraryfactsheet22|title=The Nation's Largest Libraries: A Listing By Volumes Held|publisher=''American Library Association''|access-date=2013-03-30|archive-url=https://web.archive.org/web/20121014171755/http://www.ala.org/tools/libfactsheets/alalibraryfactsheet22|archive-date=2012-10-14|dead-url=no}}</ref> 其為[[常春藤盟校]]成員之一，現共有42支參與不同運動競賽的代表隊，屬[[全美大學體育協會]]甲組。除了體育，學生的課外生活還包括各個學會所舉辦的活動。哈佛校友涵蓋8名[[美國總統]]及多國領袖與政治要員；其亦培養了62名[[富豪]][[企業家]]及335位[[羅德獎學金|羅德學者]]，人數均為全美最多<ref name=alum>{{en}}{{cite news|url=http://www.forbes.com/2010/08/11/harvard-stanford-columbia-business-billionaires-universities.html?boxes=businesschannelsections|title=Billionaire Universities|author=Janhavi Kumar Sapra|date=2010-08-11|accessdate=2010-08-31|work=[[福布斯|Forbes]]|archive-url=https://web.archive.org/web/20110515160155/http://www.forbes.com/2010/08/11/harvard-stanford-columbia-business-billionaires-universities.html?boxes=businesschannelsections|archive-date=2011-05-15|dead-url=no}}</ref><ref name=RS>{{en}}{{cite web|url=http://www.rhodesscholar.org/assets/uploads/2013_Insitutions_Winner%20Count_8_8_13.pdf|title=US Rhodes Scholarship Winners by institution (1904-2013)|accessdate=2013-09-09|publisher=The Rhodes Trust|archive-url=https://web.archive.org/web/20130929233441/http://www.rhodesscholar.org/assets/uploads/2013_Insitutions_Winner%20Count_8_8_13.pdf|archive-date=2013-09-29|dead-url=no}}</ref>。截止2019年10月， 共有[[各大學諾貝爾獎得主列表|160名諾貝爾獎得主]]、[[各大学菲尔兹奖得主列表|18位菲尔兹奖得主]]、[[各大学图灵奖得主列表|14位图灵奖得主]]現在或曾經在哈佛學習或工作<small>{{#tag:ref|每個大學對計算這個數字都有著不同的原則，如：有些大學並不計算那些在得獎以後才到有關院校的人士，而有些大學則仍將其計算在內；有些亦不計算在校任教不足1年的教職員，但其他的卻仍視其為與該校有聯繫的得獎主。這裡顯示的數字為在統一採用了最廣闊的算法後所得出的結果。詳細人物列表請見[[各大學諾貝爾獎得主列表]]。|group=註}}</small>。
